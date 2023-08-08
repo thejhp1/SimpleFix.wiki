@@ -20,4 +20,8 @@ SimpleFix, an easy ticket management system
 * Users can edit/update the claim.
 * Users can delete/cancel the claim.
 
-## 4. TO FILL
+## 4. Schedules/Routes
+* Users can view all routes for a specific technician.
+* Users can created a new route for technicians.
+* Users can edit/update the route.
+* Users can delete/cancel the route.
