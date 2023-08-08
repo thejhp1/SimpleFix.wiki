@@ -1,7 +1,7 @@
 # MVP List
 SimpleFix, an easy ticket management system
 
-## 1. Users
+## 1. Users/Employees
 * Users can sign up, log in, and log out.
 * Users can log in as a demo user to try the site.
 * Users can't view features without logging in.
