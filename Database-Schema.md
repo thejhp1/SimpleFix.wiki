@@ -1,4 +1,4 @@
 # Database Schema
-![SimpleFix_DB-Schema](https://github.com/thejhp1/SimpleFix/assets/124937654/4e117ad0-0c37-4691-afe6-295f65c69b67)
+![SimpleFix_DB-Schema](https://github.com/thejhp1/SimpleFix/assets/124937654/2bc4fdce-ff93-4385-878b-2eb4fc8c670e)
 
 
